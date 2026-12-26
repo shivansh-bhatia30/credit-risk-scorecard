@@ -1,0 +1,35 @@
+{
+  "n_rows": 1000,
+  "default_rate": 0.3,
+  "features_selected": 16,
+  "features_total": 20,
+  "top_iv_features": {
+    "status": 0.63,
+    "credit_history": 0.252,
+    "savings": 0.221,
+    "duration": 0.184,
+    "property": 0.139
+  },
+  "test_metrics": [
+    {
+      "model": "WoE Logistic Scorecard",
+      "AUC": 0.8,
+      "Gini": 0.6,
+      "KS": 0.519,
+      "CV AUC (train, 5-fold)": "0.802 \u00b1 0.030"
+    },
+    {
+      "model": "XGBoost",
+      "AUC": 0.804,
+      "Gini": 0.609,
+      "KS": 0.486,
+      "CV AUC (train, 5-fold)": "0.764 \u00b1 0.026"
+    }
+  ],
+  "cost_optimal_cutoff": 0.15,
+  "cost_at_optimal": 168,
+  "cost_at_0.5": 258,
+  "cost_reduction_pct": 34.9,
+  "approval_rate": 0.36,
+  "default_rate_among_approved": 0.102
+}

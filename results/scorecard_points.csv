@@ -1,0 +1,72 @@
+feature,bucket,woe,points
+status,... < 100 DM,-0.759,15
+status,... >= 200 DM / salary for at least 1 year,0.114,35
+status,0 <= ... < 200 DM,-0.412,23
+status,no checking account,1.176,58
+credit_history,all credits at this bank paid back duly,-1.046,13
+credit_history,critical account/other credits existing,0.695,45
+credit_history,delay in paying off in the past,-0.136,29
+credit_history,existing credits paid back duly till now,-0.078,31
+credit_history,no credits taken/all credits paid back duly,-1.118,12
+savings,... < 100 DM,-0.296,25
+savings,... >= 1000 DM,0.936,55
+savings,100 <= ... < 500 DM,-0.101,29
+savings,500 <= ... < 1000 DM,0.686,49
+savings,unknown/no savings account,0.848,53
+duration,"(-inf, 12.0]",0.492,43
+duration,"(12.0, 15.0]",0.484,43
+duration,"(15.0, 24.0]",-0.196,27
+duration,"(24.0, 30.0]",-0.129,29
+duration,"(30.0, inf]",-0.627,17
+property,building society savings agreement/life insurance,0.05,32
+property,car or other,-0.033,32
+property,real estate,0.468,37
+property,unknown/no property,-0.681,25
+employment_duration,... < 1 year,-0.575,21
+employment_duration,... >= 7 years,0.194,36
+employment_duration,1 <= ... < 4 years,0.077,34
+employment_duration,4 <= ... < 7 years,0.508,42
+employment_duration,unemployed,-0.682,18
+purpose,business,0.265,38
+purpose,car (new),-0.171,28
+purpose,car (used),0.544,45
+purpose,domestic appliances,0.39,41
+purpose,education,-0.354,23
+purpose,furniture/equipment,-0.246,26
+purpose,others,-0.215,27
+purpose,radio/television,-0.111,29
+purpose,repairs,-0.072,30
+purpose,retraining,-0.889,10
+other_installment_plans,bank,-0.743,16
+other_installment_plans,none,0.177,36
+other_installment_plans,stores,-0.319,25
+housing,for free,-0.498,26
+housing,own,0.216,35
+housing,rent,-0.468,26
+foreign_worker,no,1.516,68
+foreign_worker,yes,-0.044,31
+amount,"(-inf, 1248.2]",-0.066,31
+amount,"(1248.2, 1919.0]",0.335,37
+amount,"(1919.0, 2788.8]",0.024,32
+amount,"(2788.8, 4738.0]",0.175,35
+amount,"(4738.0, inf]",-0.408,26
+age,"(-inf, 26.0]",-0.347,27
+age,"(26.0, 30.6]",-0.068,31
+age,"(30.6, 36.0]",0.142,34
+age,"(36.0, 44.0]",0.258,36
+age,"(44.0, inf]",0.109,33
+personal_status_sex,female : divorced/separated/married,-0.244,26
+personal_status_sex,male : divorced/separated,-0.317,24
+personal_status_sex,male : married/widowed,0.069,34
+personal_status_sex,male : single,0.166,36
+installment_rate,1,0.284,43
+installment_rate,2,0.21,40
+installment_rate,3,-0.102,28
+installment_rate,4,-0.146,26
+other_debtors,co-applicant,-0.584,21
+other_debtors,guarantor,0.456,40
+other_debtors,none,0.009,32
+job,management/self-employed/highly qualified employee/officer,-0.201,35
+job,skilled employee/official,0.043,31
+job,unemployed/unskilled - non-resident,-0.842,43
+job,unskilled - resident,0.102,31
