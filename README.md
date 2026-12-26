@@ -4,6 +4,8 @@ A retail-lending PD model built the way bank credit-risk teams build them: Weigh
 
 **Data:** German Credit dataset: 1,000 loan applicants, 20 attributes (account status, credit history, loan duration, amount, savings, employment, age...), 30% defaults.
 
+**Source and credit:** Hofmann, H. (1994). *Statlog (German Credit Data)*. UCI Machine Learning Repository, https://doi.org/10.24432/C5NC77 (shared openly for research and teaching). The copy used here comes from a public mirror: https://github.com/selva86/datasets. Real loan-level data from Indian banks isn't public, so this is the standard benchmark for scorecard work.
+
 ## Method
 1. **Train/test split** 70/30, stratified. Every binning and WoE rule is learned on the training set only, so nothing leaks from the test set.
 2. **WoE binning.** Numeric variables are split into quantile bins and categorical variables keep their levels. WoE = ln(%good / %bad) per bin, with Laplace smoothing.
@@ -23,6 +25,10 @@ A retail-lending PD model built the way bank credit-risk teams build them: Weigh
 - The cost-optimal PD cut-off is **0.15**. That matches the theoretical value 1/(1+5) ≈ 0.17 for a 5:1 cost ratio. It **cuts misclassification cost by 35%** versus a naive 0.5 cut-off and **reduces the default rate among approved loans from 30% to about 10%**, at the price of a 36% approval rate.
 
 Outputs: `results/model_comparison.csv`, `results/information_value.csv`, `results/scorecard_points.csv`, `figures/`.
+
+## Charts
+![ROC curve and score distribution](figures/roc_and_score_distribution.png)
+![Information Value by feature](figures/information_value.png)
 
 ## Things to be ready to discuss
 - Why WoE + logistic is still standard in banking: monotone, explainable, easy to document for model validation and regulators (Basel IRB, RBI guidelines).
